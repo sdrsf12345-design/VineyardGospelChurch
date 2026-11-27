@@ -1,0 +1,7 @@
+{
+  "columns": ["id", "plan_id", "member_id", "plan_date", "revision", "book", "chapter", "verse", "verses", "chars", "ms", "rate", "ended", "first_at", "updated_at"],
+  "rows": [
+    ["7445d3cf-0c68-4f63-886e-b9cf3b318629", "96ea9061-5082-4d59-ad6f-4b5f601cd8d9", "70dabdd5-1b57-44fd-8070-f710c782c0d1", "2026-10-26", 1, "RUT", 4, 22, 22, 849, 203425, 1, true, "2026-10-26T09:11:51.235Z", "2026-10-26T09:15:14.660Z"],
+    ["0b5a146b-2d77-45f1-89bb-68b15539b5b7", "96ea9061-5082-4d59-ad6f-4b5f601cd8d9", "d008f4fa-28ab-4ca8-bde8-7a447dbc0d71", "2026-10-28", 1, "1SA", 4, 3, 22, 975, 29712, 1, false, "2026-10-28T15:42:07.126Z", "2026-10-28T15:42:36.838Z"]
+  ]
+}

@@ -1,0 +1,67 @@
+{
+ "bible/index.json": {
+  "contentType": "application/json",
+  "size": 10635,
+  "updated_at": "2026-11-25T12:36:08.823Z"
+ },
+ "bible/shelf-0.json": {
+  "contentType": "application/json",
+  "size": 615745,
+  "updated_at": "2026-11-25T12:36:08.827Z"
+ },
+ "bible/shelf-1.json": {
+  "contentType": "application/json",
+  "size": 829292,
+  "updated_at": "2026-11-25T12:36:08.828Z"
+ },
+ "bible/shelf-2.json": {
+  "contentType": "application/json",
+  "size": 370061,
+  "updated_at": "2026-11-25T12:36:08.829Z"
+ },
+ "bible/shelf-3.json": {
+  "contentType": "application/json",
+  "size": 544892,
+  "updated_at": "2026-11-25T12:36:08.831Z"
+ },
+ "bible/shelf-4.json": {
+  "contentType": "application/json",
+  "size": 126343,
+  "updated_at": "2026-11-25T12:36:08.832Z"
+ },
+ "bible/shelf-5.json": {
+  "contentType": "application/json",
+  "size": 367674,
+  "updated_at": "2026-11-25T12:36:08.832Z"
+ },
+ "bible/shelf-6.json": {
+  "contentType": "application/json",
+  "size": 104617,
+  "updated_at": "2026-11-25T12:36:08.832Z"
+ },
+ "bible/shelf-7.json": {
+  "contentType": "application/json",
+  "size": 205412,
+  "updated_at": "2026-11-25T12:36:08.833Z"
+ },
+ "bible/shelf-8.json": {
+  "contentType": "application/json",
+  "size": 79513,
+  "updated_at": "2026-11-25T12:36:08.833Z"
+ },
+ "bible/shelf-9.json": {
+  "contentType": "application/json",
+  "size": 48253,
+  "updated_at": "2026-11-25T12:36:08.834Z"
+ },
+ "slides/2581f4ed-047c-443f-a278-c258f5d0a0a4.jpg": {
+  "contentType": "image/jpeg",
+  "size": 840543,
+  "updated_at": "2026-11-25T12:36:08.835Z"
+ },
+ "slides/b16972c5-bfc6-4641-95eb-3a787f6a7974.jpg": {
+  "contentType": "image/jpeg",
+  "size": 705668,
+  "updated_at": "2026-11-25T12:36:08.836Z"
+ }
+}

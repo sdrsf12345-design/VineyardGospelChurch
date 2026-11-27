@@ -1,0 +1,13 @@
+{
+ "columns": [
+  "id",
+  "plan_id",
+  "member_id",
+  "plan_date",
+  "revision",
+  "items",
+  "chapters",
+  "done_at"
+ ],
+ "rows": []
+}

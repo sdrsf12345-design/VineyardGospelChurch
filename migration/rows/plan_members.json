@@ -1,0 +1,9 @@
+{
+ "columns": [
+  "id",
+  "plan_id",
+  "member_id",
+  "joined_at"
+ ],
+ "rows": []
+}

@@ -1,0 +1,146 @@
+資料庫匯出檢查：110/110 條通過
+
+members                47 /   47
+checkins              203 /  203
+votes                   2 /    2
+ballots                20 /   20
+notices                 3 /    3
+prayers                 1 /    1
+notification_reads     17 /   17
+reading_plans           1 /    1
+plan_days               0 /    0
+plan_members            0 /    0
+plan_listen             2 /    2
+home_slides             2 /    2
+staff_accounts          2 /    2
+settings               14 /   21
+church_events           0 /    0
+admin_logs              0 /    0
+push_devices           -- / null  未匯出：這一張存的是會友手機的推播憑證，讀取要另外授權；而且換了網域之後舊憑證本來就作廢，會友重開 App 會自動重新訂閱
+
+各主日的打卡筆數（拿來跟後台「聚會出席」對數字）：
+  2026-10-18 30 筆
+  2026-10-25 28 筆
+  2026-10-30 24 筆
+  2026-11-01 27 筆
+  2026-11-06 8 筆
+  2026-11-08 35 筆
+  2026-11-13 6 筆
+  2026-11-15 35 筆
+  2026-11-20 10 筆
+
+PASS  members：匯出之後才加的欄位在新主機會補上（gender、baptized）
+PASS  members：欄位與匯出清單一致
+PASS  members：筆數對得上（47）  ->  實際讀到 47
+PASS  members：沒有夾帶機密欄位
+PASS  members：主欄位沒有重複
+PASS  members：主欄位都填了
+PASS  members：每一欄的形狀都對
+PASS  checkins：欄位與匯出清單一致
+PASS  checkins：筆數對得上（203）  ->  實際讀到 203
+PASS  checkins.member_name：每一筆都推得回來
+PASS  checkins：沒有夾帶機密欄位
+PASS  checkins：主欄位沒有重複
+PASS  checkins：主欄位都填了
+PASS  checkins：每一欄的形狀都對
+PASS  votes：欄位與匯出清單一致
+PASS  votes：筆數對得上（2）  ->  實際讀到 2
+PASS  votes：沒有夾帶機密欄位
+PASS  votes：主欄位沒有重複
+PASS  votes：主欄位都填了
+PASS  votes：每一欄的形狀都對
+PASS  ballots：欄位與匯出清單一致
+PASS  ballots：筆數對得上（20）  ->  實際讀到 20
+PASS  ballots：沒有夾帶機密欄位
+PASS  ballots：主欄位沒有重複
+PASS  ballots：主欄位都填了
+PASS  ballots：每一欄的形狀都對
+PASS  notices：欄位與匯出清單一致
+PASS  notices：筆數對得上（3）  ->  實際讀到 3
+PASS  notices：沒有夾帶機密欄位
+PASS  notices：主欄位沒有重複
+PASS  notices：主欄位都填了
+PASS  notices：每一欄的形狀都對
+PASS  prayers：欄位與匯出清單一致
+PASS  prayers：筆數對得上（1）  ->  實際讀到 1
+PASS  prayers：沒有夾帶機密欄位
+PASS  prayers：主欄位沒有重複
+PASS  prayers：主欄位都填了
+PASS  prayers：每一欄的形狀都對
+PASS  notification_reads：欄位與匯出清單一致
+PASS  notification_reads：筆數對得上（17）  ->  實際讀到 17
+PASS  notification_reads：沒有夾帶機密欄位
+PASS  notification_reads：主欄位沒有重複
+PASS  notification_reads：主欄位都填了
+PASS  notification_reads：每一欄的形狀都對
+PASS  reading_plans：欄位與匯出清單一致
+PASS  reading_plans：筆數對得上（1）  ->  實際讀到 1
+PASS  reading_plans：沒有夾帶機密欄位
+PASS  reading_plans：主欄位沒有重複
+PASS  reading_plans：主欄位都填了
+PASS  reading_plans：每一欄的形狀都對
+PASS  plan_days：欄位與匯出清單一致
+PASS  plan_days：筆數對得上（0）  ->  實際讀到 0
+PASS  plan_days：沒有夾帶機密欄位
+PASS  plan_days：主欄位沒有重複
+PASS  plan_days：主欄位都填了
+PASS  plan_days：每一欄的形狀都對
+PASS  plan_members：欄位與匯出清單一致
+PASS  plan_members：筆數對得上（0）  ->  實際讀到 0
+PASS  plan_members：沒有夾帶機密欄位
+PASS  plan_members：主欄位沒有重複
+PASS  plan_members：主欄位都填了
+PASS  plan_members：每一欄的形狀都對
+PASS  plan_listen：欄位與匯出清單一致
+PASS  plan_listen：筆數對得上（2）  ->  實際讀到 2
+PASS  plan_listen：沒有夾帶機密欄位
+PASS  plan_listen：主欄位沒有重複
+PASS  plan_listen：主欄位都填了
+PASS  plan_listen：每一欄的形狀都對
+PASS  home_slides：欄位與匯出清單一致
+PASS  home_slides：筆數對得上（2）  ->  實際讀到 2
+PASS  home_slides：沒有夾帶機密欄位
+PASS  home_slides：主欄位沒有重複
+PASS  home_slides：主欄位都填了
+PASS  home_slides：每一欄的形狀都對
+PASS  staff_accounts：欄位與匯出清單一致
+PASS  staff_accounts：筆數對得上（2）  ->  實際讀到 2
+PASS  staff_accounts：沒有夾帶機密欄位
+PASS  staff_accounts：主欄位沒有重複
+PASS  staff_accounts：主欄位都填了
+PASS  staff_accounts：每一欄的形狀都對
+PASS  settings：欄位與匯出清單一致
+PASS  settings：筆數對得上（14）  ->  實際讀到 14
+PASS  settings：沒有夾帶機密欄位
+PASS  settings：沒有匯出密碼雜湊與推播金鑰
+PASS  settings：主欄位沒有重複
+PASS  settings：主欄位都填了
+PASS  settings：每一欄的形狀都對
+PASS  church_events：欄位與匯出清單一致
+PASS  church_events：筆數對得上（0）  ->  實際讀到 0
+PASS  church_events：沒有夾帶機密欄位
+PASS  church_events：主欄位沒有重複
+PASS  church_events：主欄位都填了
+PASS  church_events：每一欄的形狀都對
+PASS  admin_logs：欄位與匯出清單一致
+PASS  admin_logs：筆數對得上（0）  ->  實際讀到 0
+PASS  admin_logs：沒有夾帶機密欄位
+PASS  admin_logs：主欄位沒有重複
+PASS  admin_logs：主欄位都填了
+PASS  admin_logs：每一欄的形狀都對
+PASS  ballots：member_id 都找得到會友
+PASS  checkins：member_id 都找得到會友
+PASS  notification_reads：member_id 都找得到會友
+PASS  plan_days：member_id 都找得到會友
+PASS  plan_listen：member_id 都找得到會友
+PASS  plan_members：member_id 都找得到會友
+PASS  ballots.vote_id 都找得到對應的 votes
+PASS  plan_days.plan_id 都找得到對應的 reading_plans
+PASS  plan_listen.plan_id 都找得到對應的 reading_plans
+PASS  plan_members.plan_id 都找得到對應的 reading_plans
+PASS  notification_reads：指向不存在投票的筆數（只提醒，不擋）  ->  1 筆
+
+產出的檔案：
+  migration/out/schema.sql  建表（含索引）
+  migration/out/data.sql    插入資料
+  migration/out/csv/        每張表一份 CSV，可以直接匯進 Google 試算表

@@ -1,0 +1,29 @@
+# 基督教葡萄園福音教會主日打卡：放上 Cloudflare 用的設定檔。
+# 這一支只在你要部署到 Cloudflare 時才會被讀到，Qoder Sites 那邊完全不看它，
+# 所以放進專案裡不會影響現在線上那個網站。
+#
+# 要改的地方只有 database_id：跑 node dev/cloudflare-deploy.mjs 時會自己填進來，
+# 自己建資料庫的話就把 D1 給你的那組 ID 貼到下面引號裡。
+name = "vineyard-checkin"
+main = "cloudflare/worker.mjs"
+compatibility_date = "2026-11-01"
+
+# 網站畫面（web/）綁成靜態資產，Worker 裡用 env.ASSETS 取得。
+# run_worker_first = true：每個請求先進 Worker，這樣 HTML／Service Worker
+# 才能強制「每次都問伺服器」（否則改了東西會友的手機還在跑舊的那一份）。
+[assets]
+directory = "web"
+binding = "ASSETS"
+run_worker_first = true
+
+# 資料庫（D1）。綁定名稱 DB 要跟 cloudflare/db.mjs 用的 env.DB 一致。
+# 輪播圖與聖經檔也放在同一組 D1 的 files 表裡（見 cloudflare/storage.mjs），
+# 所以這一份設定完全沒有 R2——R2 要綁信用卡才開得通，我們不需要它。
+[[d1_databases]]
+binding = "DB"
+database_name = "vineyard-checkin-db"
+database_id = "3a4714fe-da4a-4a64-9353-5103b7054d50"
+
+# 後台的「-worker 日誌」，出問題時可以在 Cloudflare 網頁上看到錯誤原文。
+[observability]
+enabled = true

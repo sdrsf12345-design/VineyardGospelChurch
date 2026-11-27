@@ -1,0 +1,6 @@
+{
+  "columns": ["id", "name", "start_date", "end_date", "start_book", "start_chapter", "chapters_per_day", "audience", "status", "revision", "reminder_time", "created_at", "updated_at", "updated_by"],
+  "rows": [
+    ["96ea9061-5082-4d59-ad6f-4b5f601cd8d9", "2026 讀經功能測試", "2026-10-26", "2026-12-31", "RUT", 4, 2, "all", "active", 1, "07:00", "2026-10-26T09:06:22.670Z", "2026-10-26T09:06:22.670Z", "鍾忠"]
+  ]
+}

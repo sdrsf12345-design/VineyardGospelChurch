@@ -1,0 +1,14 @@
+{
+ "columns": [
+  "id",
+  "title",
+  "body",
+  "starts_at",
+  "ends_at",
+  "location",
+  "signup",
+  "created_at",
+  "updated_at"
+ ],
+ "rows": []
+}
